@@ -1,0 +1,6 @@
+roll_numbers = [101, 105, 102, 105, 103, 101]
+unique_roll_numbers = []
+for roll in roll_numbers:
+    if roll not in unique_roll_numbers:
+        unique_roll_numbers.append(roll)
+print("Unique roll numbers:", unique_roll_numbers)
