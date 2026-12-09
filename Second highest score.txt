@@ -1,0 +1,10 @@
+scores = [45, 88, 67, 90, 82]
+highest = float('-inf')
+second_highest = float('-inf')
+for score in scores:
+    if score > highest:
+        second_highest = highest
+        highest = score
+    elif score > second_highest:
+        second_highest = score
+print("Second highest score:", second_highest)
